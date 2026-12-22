@@ -1,8 +1,9 @@
 {
-  "version": "1.0.0",
-  "min": "1.0.0",
-  "store": "",
-  "notes": [
-    "First release"
-  ]
+    "version":  "1.0.0",
+    "min":  "1.0.0",
+    "store":  "",
+    "notes":  [
+                  "First release"
+              ],
+    "sig":  "b62c9B8qyS4LLBpEl+0EgNX7/doTsjw0AbRvVRWbL3r2bh6xESgurkJcpp97tESRnpLxkjtsZbKfOSPJmLJaFnt0qmVBzivbsjxb4UeOdfwN0fhKpo60960txoY23591+h+3ey7tOepxXHmotk/Rc4rGn7gffdi2I9iOuCfF1TayspYLoZJU+Y474We5Mgjfyvlfg/BKOEd7B56CD7yFkP7BLdVnJ3YD881r8Fo1Gi5B3JG89aLqcaIoyTT6C/X+xcoyKmXNL10lo/m/pc9BL9EktS4FraqHYWohoCE/KT3SJIYZjgHT18KCFoxA90L6ynNSJpnE52IxCzGswlhedCSoaEs5TV2h+3Rn4Iaex5/20XhrHyGnvOMNwSW+U/w2bPh05OfPvtK8oZkN6RLB+gDpZY/4R5D57zOdtA/TxCcKx5Sab5+tRejGRO3eNBufXfb2UD1imIBOz3zn1i4JHfBEwcOdndpH85pxifuB+aerLgEN4dbnolykMxBtHI9R"
 }
